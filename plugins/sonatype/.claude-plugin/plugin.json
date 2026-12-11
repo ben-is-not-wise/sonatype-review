@@ -1,6 +1,6 @@
 {
   "name": "sonatype",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Review failed Sonatype Lifecycle (Nexus IQ) scans on a GitHub PR: triage each flagged package (bump, waiver or do nothing) and optionally create a branch with the upgrades",
   "author": {
     "name": "BWise"

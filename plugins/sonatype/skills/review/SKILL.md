@@ -83,7 +83,11 @@ Start with one line: the PR, the run id, and which targets failed on policy. The
 | Target | Package | Current | Best version | Criticality (CVSS) | Vulnerabilities | Runtime / Dev | Action |
 |---|---|---|---|---|---|---|---|
 
-Sort by criticality, then by target. Put the waiver assessments under the table, one short paragraph per package. Mention breaking (newer-major) upgrades and transitive-fix methods there too.
+Sort by criticality, then by target.
+
+Under the table, add a **What these packages are** list with one bullet for each package in the table, in the same order. In one or two lines, say what the package does in general and why it's in this project. For a direct dependency, say what the project uses it for; search the code for its imports or usages. If nothing uses it, say so, and suggest removing it as an alternative to bumping. For a transitive dependency, name the top-level package that brings it in. Base the general description on the registry (`npm view <pkg> description`, the NuGet package page, or the `<description>` in the Maven POM), not on the package name alone.
+
+After that, put the waiver assessments, one short paragraph per package. Mention breaking (newer-major) upgrades and transitive-fix methods there too.
 
 ## Step 4: Offer an upgrade branch
 

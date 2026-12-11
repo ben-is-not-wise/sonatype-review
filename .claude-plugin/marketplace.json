@@ -1,0 +1,14 @@
+{
+  "name": "sonatype-review",
+  "description": "Internal Claude Code plugins for the team",
+  "owner": {
+    "name": "BWise"
+  },
+  "plugins": [
+    {
+      "name": "sonatype",
+      "source": "./plugins/sonatype",
+      "description": "Review failed Sonatype Lifecycle scans on a PR and upgrade the flagged packages"
+    }
+  ]
+}
